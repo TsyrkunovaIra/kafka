@@ -4,8 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="612e8025-94bb-43cb-a331-6a60677428c7" name="Changes" comment="order">
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/kafka/Order.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/kafka/Order.java" afterDir="false" />
+    <list default="true" id="612e8025-94bb-43cb-a331-6a60677428c7" name="Changes" comment="orderService">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/kafka/OrderController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -35,7 +36,7 @@
     </excluded-from-favorite>
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="spring" />
+        <entry key="$PROJECT_DIR$" value="OrderService" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -62,7 +63,7 @@
     "Application.Main.executor": "Run",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "order",
+    "git-widget-placeholder": "OrderController",
     "kotlin-language-version-configured": "true"
   }
 }]]></component>
@@ -130,12 +131,29 @@
       <option name="project" value="LOCAL" />
       <updated>1764245787121</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="order">
+      <option name="closed" value="true" />
+      <created>1764245856564</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1764245856564</updated>
+    </task>
+    <task id="LOCAL-00004" summary="orderService">
+      <option name="closed" value="true" />
+      <created>1764246168031</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1764246168031</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="first commit" />
     <MESSAGE value="order" />
-    <option name="LAST_COMMIT_MESSAGE" value="order" />
+    <MESSAGE value="orderService" />
+    <option name="LAST_COMMIT_MESSAGE" value="orderService" />
   </component>
 </project>
