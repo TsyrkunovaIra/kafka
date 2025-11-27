@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="612e8025-94bb-43cb-a331-6a60677428c7" name="Changes" comment="controller">
+    <list default="true" id="612e8025-94bb-43cb-a331-6a60677428c7" name="Changes" comment="docker">
+      <change afterPath="$PROJECT_DIR$/http/.editorconfig" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/http/http_load_test.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/http/save-order.http" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/http/scratch_1.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -35,7 +39,7 @@
     </excluded-from-favorite>
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="OrderController" />
+        <entry key="$PROJECT_DIR$" value="docker-compose" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -62,11 +66,17 @@
     "Application.Main.executor": "Run",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "docker-compose",
-    "kotlin-language-version-configured": "true"
+    "git-widget-placeholder": "http",
+    "kotlin-language-version-configured": "true",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
   },
   "keyToStringList": {
     "com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File": [
+      "PLAIN_TEXT",
+      "JSON",
       "yaml"
     ]
   }
@@ -74,6 +84,10 @@
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
       <recent name="com.example.kafka" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\User\IdeaProjects\kafka\http" />
+      <recent name="C:\Users\User\IdeaProjects\kafka" />
     </key>
   </component>
   <component name="RunManager" selected="Application.KafkaApplication">
@@ -159,8 +173,19 @@
       <option name="project" value="LOCAL" />
       <updated>1764246993141</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="docker">
+      <option name="closed" value="true" />
+      <created>1764248460923</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1764248460923</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName="docker-compose.yml" />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
     <option name="TAB_STATES">
@@ -190,6 +215,7 @@
     <MESSAGE value="order" />
     <MESSAGE value="orderService" />
     <MESSAGE value="controller" />
-    <option name="LAST_COMMIT_MESSAGE" value="controller" />
+    <MESSAGE value="docker" />
+    <option name="LAST_COMMIT_MESSAGE" value="docker" />
   </component>
 </project>
